@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1對1 格鬥遊戲</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- UI 層：血條與計時器 -->
+        <div class="ui-layer">
+            <!-- Player 1 血條 -->
+            <div class="health-bar-container">
+                <div id="player-health" class="health-bar-fill"></div>
+            </div>
+            <!-- 計時器 -->
+            <div id="timer" class="timer">60</div>
+            <!-- Player 2 血條 -->
+            <div class="health-bar-container">
+                <div id="enemy-health" class="health-bar-fill enemy-health"></div>
+            </div>
+        </div>
+        <div id="display-result" class="display-result">平局</div>
+        <canvas id="gameCanvas"></canvas>
+        <div id="game-over-screen" class="game-over-screen">
+            <div class="game-over-content">
+                <h2 id="game-over-text">遊戲結束</h2>
+                <button id="restart-button">重新開始</button>
+            </div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
